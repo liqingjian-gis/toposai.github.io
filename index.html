@@ -1,360 +1,538 @@
+
+
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN" data-default-color-scheme=auto>
+
+
+
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
+
+  <link rel="apple-touch-icon" sizes="76x76" href="/ToposAI/img/fluid.png">
+  <link rel="icon" href="/ToposAI/img/fluid.png">
   
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
   
-  <title>产品与技术</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="拓扑思（TOPOS AI）是领先的空间智能解决方案提供商。我们直面物理世界数字化中的核心瓶颈——“数据峡谷”，通过自研的“**感知-重建-理解-赋能**”全链路技术闭环，拓扑空间数据，将混乱的原始数据（影像、点云）实时转化为可计算、可交互的语义化数字孪生。我们的平台通过API和MCP协议，直接赋能AI智能体、机器人及行业应用，重塑智慧交通、仓储物流、智慧城市、工业制造等关键领域的场景智能。">
+  <meta name="theme-color" content="#2f4154">
+  <meta name="author" content="拓扑思">
+  <meta name="keywords" content="">
+  
+    <meta name="description" content="拓扑思（TOPOS AI）是领先的空间智能解决方案提供商。我们直面物理世界数字化中的核心瓶颈——“数据峡谷”，通过自研的“**感知-重建-理解-赋能**”全链路技术闭环，拓扑空间数据，将混乱的原始数据（影像、点云）实时转化为可计算、可交互的语义化数字孪生。我们的平台通过API和MCP协议，直接赋能AI智能体、机器人及行业应用，重塑智慧交通、仓储物流、智慧城市、工业制造等关键领域的场景智能。">
 <meta property="og:type" content="website">
-<meta property="og:title" content="产品与技术">
+<meta property="og:title" content="物理世界编译器">
 <meta property="og:url" content="https://liqingjian-gis.github.io/ToposAI/index.html">
-<meta property="og:site_name" content="产品与技术">
+<meta property="og:site_name" content="物理世界编译器">
 <meta property="og:description" content="拓扑思（TOPOS AI）是领先的空间智能解决方案提供商。我们直面物理世界数字化中的核心瓶颈——“数据峡谷”，通过自研的“**感知-重建-理解-赋能**”全链路技术闭环，拓扑空间数据，将混乱的原始数据（影像、点云）实时转化为可计算、可交互的语义化数字孪生。我们的平台通过API和MCP协议，直接赋能AI智能体、机器人及行业应用，重塑智慧交通、仓储物流、智慧城市、工业制造等关键领域的场景智能。">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:author" content="拓扑思">
-<meta name="twitter:card" content="summary">
-  
-    <link rel="alternate" href="/ToposAI/atom.xml" title="产品与技术" type="application/atom+xml">
-  
-  
-    <link rel="shortcut icon" href="/ToposAI/favicon.png">
+<meta name="twitter:card" content="summary_large_image">
   
   
   
-<link rel="stylesheet" href="/ToposAI/css/style.css">
+  <title>物理世界编译器</title>
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
+
+
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1749284_5i9bdhy70f8.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1736178_k526ubmyhba.css">
+
+
+<link  rel="stylesheet" href="/ToposAI/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/ToposAI/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/ToposAI/css/highlight-dark.css" />
+  
+
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    Fluid.ctx = Object.assign({}, Fluid.ctx)
+    var CONFIG = {"hostname":"liqingjian-gis.github.io","root":"/ToposAI/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/ToposAI/local-search.xml","include_content_in_search":true};
+
+    if (CONFIG.web_analytics.follow_dnt) {
+      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
+    }
+  </script>
+  <script  src="/ToposAI/js/utils.js" ></script>
+  <script  src="/ToposAI/js/color-schema.js" ></script>
+  
+
 
   
-    
-<link rel="stylesheet" href="/ToposAI/fancybox/jquery.fancybox.min.css">
-
-  
-  
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
-
 <meta name="generator" content="Hexo 7.3.0"></head>
 
+
 <body>
-  <div id="container">
-    <div id="wrap">
-      <header id="header">
-  <div id="banner"></div>
-  <div id="header-outer" class="outer">
-    <div id="header-title" class="inner">
-      <h1 id="logo-wrap">
-        <a href="/ToposAI/" id="logo">产品与技术</a>
-      </h1>
-      
-        <h2 id="subtitle-wrap">
-          <a href="/ToposAI/" id="subtitle">拓扑数字空间，思创场景智能</a>
-        </h2>
-      
-    </div>
-    <div id="header-inner" class="inner">
-      <nav id="main-nav">
-        <a id="main-nav-toggle" class="nav-icon"><span class="fa fa-bars"></span></a>
-        
-          <a class="main-nav-link" href="/ToposAI/">Home</a>
-        
-          <a class="main-nav-link" href="/ToposAI/archives">Archives</a>
-        
-      </nav>
-      <nav id="sub-nav">
-        
-        
-          <a class="nav-icon" href="/ToposAI/atom.xml" title="RSS 订阅"><span class="fa fa-rss"></span></a>
-        
-        <a class="nav-icon nav-search-btn" title="搜索"><span class="fa fa-search"></span></a>
-      </nav>
-      <div id="search-form-wrap">
-        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="搜索"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="https://liqingjian-gis.github.io/ToposAI"></form>
-      </div>
-    </div>
-  </div>
-</header>
-
-      <div class="outer">
-        <section id="main">
-  
-    <article id="post-产品与方案" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
-  <div class="article-meta">
-    <a href="/ToposAI/%E4%BA%A7%E5%93%81%E4%B8%8E%E6%96%B9%E6%A1%88.html" class="article-date">
-  <time class="dt-published" datetime="2025-10-20T15:19:40.000Z" itemprop="datePublished">2025-10-20</time>
-</a>
-    
-  </div>
-  <div class="article-inner">
-    
-    
-      <header class="article-header">
-        
-  
-    <h1 itemprop="name">
-      <a class="p-name article-title" href="/ToposAI/%E4%BA%A7%E5%93%81%E4%B8%8E%E6%96%B9%E6%A1%88.html">产品与方案</a>
-    </h1>
   
 
-      </header>
-    
-    <div class="e-content article-entry" itemprop="articleBody">
-      
-        <p>  <strong>拓扑思 (ToposAI)</strong> 是领先的空间智能解决方案提供商。我们致力于破解物理世界数字化的核心瓶颈——<strong>“数据峡谷”</strong>。</p>
-<p>​        通过自研的 <strong>“感知-重建-理解-赋能”</strong> 全链路技术体系，我们将混乱的原始数据（影像、点云）实时<strong>拓扑</strong>成可计算、可交互的语义化世界模型。我们的平台通过API与MCP协议，直接为AI智能体、机器人及行业应用<strong>注入空间智能</strong>，重塑智慧交通、仓储物流、智慧城市与工业制造等关键领域的决策与效率。</p>
-<p>我们的核心壁垒，在于构建了从数据到价值的完整闭环。这一闭环驱动的<strong>“数据飞轮”</strong> 正持续加速，不断深化我们的技术护城河。</p>
-<p><strong>解决方案：TOPOS一站式空间智能平台——从数据到智能的转换器</strong></p>
-<p>我们提供“软硬结合”的一站式解决方案，旨在 <strong>“拓扑数字空间，思创场景智能”</strong> 。</p>
-<p><strong>核心产品矩阵</strong></p>
-<ol>
-<li><p><strong>Livo系列智能采集硬件（感知触角）</strong></p>
-<ul>
-<li><strong>定位：</strong> 移动的智能数据采集节点，实现“感知即采集”。</li>
-<li><strong>产品线：</strong> 覆盖手持（X系列）、机器人（G系列）、无人机（H系列）全系列。</li>
-<li><strong>价值：</strong> 为云端自动化处理提供高质量、标准化的<strong>空间数据</strong>源。</li>
-</ul>
-</li>
-<li><p><strong>TOPOS Cloud云端智能引擎（拓扑核心）</strong></p>
-<ul>
-<li><p><strong>定位：</strong> 全自动化的SaaS平台，用户上传数据，平台自动输出智能结果。</p>
-</li>
-<li><p><strong>核心输出：</strong></p>
-<ul>
-<li><p><strong>高保真实景三维模型：</strong> 基于前沿技术，实现快速、精准的<strong>数字空间</strong>重建。</p>
-</li>
-<li><p><strong>结构化矢量数据：</strong> 基于行业大模型，自动提取关键要素，实现<strong>空间数据</strong>的结构化。</p>
-</li>
-<li><p><strong>语义化空间数据库：</strong> 模型中的每个物体都被识别并标签化，成为可搜索、可分析的智能实体。</p>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><p><strong>TOPOS Studio &amp; API &#x2F; MCP服务（赋能接口）</strong></p>
-<ul>
-<li><strong>TOPOS Studio：</strong> 为行业用户提供轻量化的Web端数据查看、编辑与分析工具。</li>
-<li><strong>API &amp; MCP Server：</strong> 为开发者与企业提供标准接口，将我们的 <strong>“****空间智能”</strong> 能力无缝嵌入其业务系统与AI智能体，直接<strong>重塑</strong>其业务<strong>场景</strong>。</li>
-</ul>
-</li>
-</ol>
-<hr>
-<h2 id="重点应用场景"><a href="#重点应用场景" class="headerlink" title="重点应用场景"></a>重点应用场景</h2><h3 id="🛣️-智慧高速公路管理"><a href="#🛣️-智慧高速公路管理" class="headerlink" title="🛣️ 智慧高速公路管理"></a>🛣️ 智慧高速公路管理</h3><p><strong>挑战</strong>：传统高速公路地图更新滞后，无法满足实时管理需求<br><strong>解决方案</strong>：</p>
-<ul>
-<li>无人机自动巡检，实时采集道路状况</li>
-<li>AI自动生成高精度高速公路数字地图</li>
-<li>路侧传感器数据实时接入分析</li>
-<li>应急车辆优先路径规划<br><strong>核心价值</strong>：</li>
-<li>地图更新效率提升90%</li>
-<li>事故响应时间缩短40%</li>
-<li>道路通行效率提升25%</li>
-</ul>
-<h3 id="🚢-现代化港口运营"><a href="#🚢-现代化港口运营" class="headerlink" title="🚢 现代化港口运营"></a>🚢 现代化港口运营</h3><p><strong>挑战</strong>：港口区域复杂，作业场景动态变化频繁<br><strong>解决方案</strong>：</p>
-<ul>
-<li>机器狗自动巡检集装箱堆场</li>
-<li>无人机实时监控港口作业区域</li>
-<li>自动化生成港口作业区域数字地图</li>
-<li>全流程可视化运营监控<br><strong>核心价值</strong>：</li>
-<li>堆场空间利用率提升30%</li>
-<li>设备调度效率提升50%</li>
-<li>安全事故发生率降低60%</li>
-</ul>
-<h3 id="⛰️-智能化矿山管理"><a href="#⛰️-智能化矿山管理" class="headerlink" title="⛰️ 智能化矿山管理"></a>⛰️ 智能化矿山管理</h3><p><strong>挑战</strong>：矿山地形复杂，传统测绘成本高、周期长<br><strong>解决方案</strong>：</p>
-<ul>
-<li>无人机集群自动测绘矿区地形</li>
-<li>巡检机器人实时监控开采作业</li>
-<li>基于多源数据智能生成矿区三维地图</li>
-<li>实时监控安全作业区域<br><strong>核心价值</strong>：</li>
-<li>测绘成本降低80%</li>
-<li>开采效率提升35%</li>
-<li>安全风险识别能力提升3倍</li>
-</ul>
-<h3 id="⚡-智能化电力应用"><a href="#⚡-智能化电力应用" class="headerlink" title="⚡ 智能化电力应用"></a>⚡ 智能化电力应用</h3><p><strong>挑战</strong>：电力设施分布广泛，传统巡检效率低下<br><strong>解决方案</strong>：</p>
-<ul>
-<li>无人机自动巡检输电线路，智能识别设备隐患</li>
-<li>变电站设备三维建模与数字化管理</li>
-<li>配电网络空间布局优化分析</li>
-<li>电力设施全生命周期位置管理<br><strong>核心价值</strong>：</li>
-<li>巡检效率提升85%</li>
-<li>故障定位时间缩短60%</li>
-<li>设备管理精度提升3倍</li>
-</ul>
-<h3 id="💧-智慧水务管线管理"><a href="#💧-智慧水务管线管理" class="headerlink" title="💧 智慧水务管线管理"></a>💧 智慧水务管线管理</h3><p><strong>挑战</strong>：地下管网复杂隐蔽，维护管理困难<br><strong>解决方案</strong>：</p>
-<ul>
-<li>构建地下管网精确三维数字孪生</li>
-<li>空间数据分析快速定位管道漏损</li>
-<li>智能化调度管网巡检维修任务</li>
-<li>基于空间位置的应急抢险决策支持<br><strong>核心价值</strong>：</li>
-<li>漏损检测效率提升75%</li>
-<li>维修响应时间缩短50%</li>
-<li>管网运维成本降低40%</li>
-</ul>
-<h3 id="🚄-智能地铁高铁运营"><a href="#🚄-智能地铁高铁运营" class="headerlink" title="🚄 智能地铁高铁运营"></a>🚄 智能地铁高铁运营</h3><p><strong>挑战</strong>：轨道交通系统复杂，运营管理要求高<br><strong>解决方案</strong>：</p>
-<ul>
-<li>构建车站室内外一体化三维模型</li>
-<li>精准管理轨道信号等关键设施</li>
-<li>实时监测客流分布优化疏导方案</li>
-<li>自动化巡检路线规划与执行监控<br><strong>核心价值</strong>：</li>
-<li>客流疏导效率提升45%</li>
-<li>设备巡检效率提升70%</li>
-<li>运营安全水平提升2倍</li>
-</ul>
-<h3 id="🏢-商业地产数字化"><a href="#🏢-商业地产数字化" class="headerlink" title="🏢 商业地产数字化"></a>🏢 商业地产数字化</h3><p><strong>挑战</strong>：商业空间布局频繁调整，传统地图更新困难<br><strong>解决方案</strong>：</p>
-<ul>
-<li>手持设备快速采集商户信息</li>
-<li>服务机器人实时更新空间状态</li>
-<li>智能识别商户位置和品牌信息</li>
-<li>集成营销活动与导航服务<br><strong>核心价值</strong>：</li>
-<li>地图更新效率提升95%</li>
-<li>顾客满意度提升30%</li>
-<li>商户销售额平均增长15%</li>
-</ul>
-<h3 id="🏭-智慧工厂"><a href="#🏭-智慧工厂" class="headerlink" title="🏭 智慧工厂"></a>🏭 智慧工厂</h3><p><strong>挑战</strong>：生产线布局复杂，物料流转效率待提升<br><strong>解决方案</strong>：</p>
-<ul>
-<li>AGV机器人实时采集产线数据</li>
-<li>工业相机自动识别设备状态</li>
-<li>数字孪生工厂快速构建</li>
-<li>设备位置实时监控管理<br><strong>核心价值</strong>：</li>
-<li>物料流转时间缩短40%</li>
-<li>产线布局优化效率提升60%</li>
-<li>设备利用率提升25%</li>
-</ul>
-<h3 id="🏥-智慧医疗园区"><a href="#🏥-智慧医疗园区" class="headerlink" title="🏥 智慧医疗园区"></a>🏥 智慧医疗园区</h3><p><strong>挑战</strong>：医院科室分布复杂，患者寻路困难<br><strong>解决方案</strong>：</p>
-<ul>
-<li>服务机器人实时导诊导航</li>
-<li>手持终端快速更新科室信息</li>
-<li>智能科室导航与预约提醒</li>
-<li>应急医疗资源智能调度<br><strong>核心价值</strong>：</li>
-<li>患者问询量减少70%</li>
-<li>就诊等待时间缩短35%</li>
-<li>医疗设备使用率提升45%</li>
-</ul>
-<hr>
-<h2 id="为什么选择拓扑智能？"><a href="#为什么选择拓扑智能？" class="headerlink" title="为什么选择拓扑智能？"></a>为什么选择拓扑智能？</h2><h3 id="💡-全链路智能采集"><a href="#💡-全链路智能采集" class="headerlink" title="💡 全链路智能采集"></a>💡 全链路智能采集</h3><p>支持从手持设备到无人机、机器狗、机器人的全系列智能采集设备，构建完整的空间数据采集生态。</p>
-<h3 id="🚀-实时数据处理"><a href="#🚀-实时数据处理" class="headerlink" title="🚀 实时数据处理"></a>🚀 实时数据处理</h3><p>强大的实时数据处理能力，支持多设备并发接入，确保数据的时效性和准确性。</p>
-<h3 id="📈-智能算法驱动"><a href="#📈-智能算法驱动" class="headerlink" title="📈 智能算法驱动"></a>📈 智能算法驱动</h3><p>基于深度学习的智能算法，实现从原始数据到业务洞察的自动化处理。</p>
-<h3 id="🔒-企业级安全保障"><a href="#🔒-企业级安全保障" class="headerlink" title="🔒 企业级安全保障"></a>🔒 企业级安全保障</h3><p>完善的数据安全体系和稳定的服务架构，保障业务连续性和数据安全。</p>
-<h3 id="🌐-开放合作生态"><a href="#🌐-开放合作生态" class="headerlink" title="🌐 开放合作生态"></a>🌐 开放合作生态</h3><p>与行业伙伴深度合作，为客户提供更完整的数字化解决方案。</p>
-<hr>
-<h2 id="我们的技术优势"><a href="#我们的技术优势" class="headerlink" title="我们的技术优势"></a>我们的技术优势</h2><h3 id="多设备协同采集"><a href="#多设备协同采集" class="headerlink" title="多设备协同采集"></a>多设备协同采集</h3><p>支持各类智能设备的协同作业，实现全方位、多角度的空间数据采集。</p>
-<h3 id="实时数据处理"><a href="#实时数据处理" class="headerlink" title="实时数据处理"></a>实时数据处理</h3><p>建立高效的数据处理流水线，确保采集数据的实时解析和应用。</p>
-<h3 id="智能算法引擎"><a href="#智能算法引擎" class="headerlink" title="智能算法引擎"></a>智能算法引擎</h3><p>基于AI的智能算法，实现空间数据的自动化处理和智能分析。</p>
-<h3 id="可扩展架构"><a href="#可扩展架构" class="headerlink" title="可扩展架构"></a>可扩展架构</h3><p>采用模块化设计，支持根据业务发展需求灵活扩展功能。</p>
-<hr>
-<h2 id="开启智能空间之旅"><a href="#开启智能空间之旅" class="headerlink" title="开启智能空间之旅"></a>开启智能空间之旅</h2><p>无论您是想要提升运营效率、改善用户体验，还是构建创新的空间服务，拓扑智能都能为您提供专业的解决方案。</p>
-<p><strong>立即行动，体验智能制图带来的变革：</strong></p>
-<p>📧 <strong>商务咨询</strong>：<a href="mailto:&#x73;&#x61;&#x6c;&#x65;&#115;&#x40;&#116;&#x6f;&#x70;&#111;&#115;&#97;&#105;&#x2e;&#x63;&#x6f;&#x6d;&#x2e;&#99;&#110;">&#x73;&#x61;&#x6c;&#x65;&#115;&#x40;&#116;&#x6f;&#x70;&#111;&#115;&#97;&#105;&#x2e;&#x63;&#x6f;&#x6d;&#x2e;&#99;&#110;</a><br>🔧 <strong>技术合作</strong>：<a href="mailto:&#x74;&#x65;&#x63;&#x68;&#64;&#x74;&#x6f;&#112;&#x6f;&#x73;&#x61;&#x69;&#x2e;&#x63;&#111;&#x6d;&#x2e;&#99;&#x6e;">&#x74;&#x65;&#x63;&#x68;&#64;&#x74;&#x6f;&#112;&#x6f;&#x73;&#x61;&#x69;&#x2e;&#x63;&#111;&#x6d;&#x2e;&#99;&#x6e;</a><br>📞 <strong>联系我们</strong>：13621152303</p>
-<p><strong>拓扑思（佛山）智能科技有限公司</strong>——<strong>空间智能的思创者</strong></p>
-
-      
-    </div>
-    <footer class="article-footer">
-      <a data-url="https://liqingjian-gis.github.io/ToposAI/%E4%BA%A7%E5%93%81%E4%B8%8E%E6%96%B9%E6%A1%88.html" data-id="cmhal051p0000x8ht92uiaope" data-title="产品与方案" class="article-share-link"><span class="fa fa-share">分享</span></a>
-      
-      
-      
-  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/ToposAI/tags/%E4%BA%A7%E5%93%81/" rel="tag">产品</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/ToposAI/tags/%E5%B9%B3%E5%8F%B0/" rel="tag">平台</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/ToposAI/tags/%E5%BA%94%E7%94%A8/" rel="tag">应用</a></li></ul>
-
-    </footer>
-  </div>
-  
-</article>
-
-
-
-  
-
-
-</section>
-        
-          <aside id="sidebar">
-  
+  <header>
     
 
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">标签</h3>
-    <div class="widget">
-      <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/ToposAI/tags/%E4%BA%A7%E5%93%81/" rel="tag">产品</a></li><li class="tag-list-item"><a class="tag-list-link" href="/ToposAI/tags/%E5%B9%B3%E5%8F%B0/" rel="tag">平台</a></li><li class="tag-list-item"><a class="tag-list-link" href="/ToposAI/tags/%E5%BA%94%E7%94%A8/" rel="tag">应用</a></li></ul>
-    </div>
-  </div>
+<div class="header-inner" style="height: 100vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/ToposAI/">
+      <strong>Fluid</strong>
+    </a>
 
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
 
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">标签云</h3>
-    <div class="widget tagcloud">
-      <a href="/ToposAI/tags/%E4%BA%A7%E5%93%81/" style="font-size: 10px;">产品</a> <a href="/ToposAI/tags/%E5%B9%B3%E5%8F%B0/" style="font-size: 10px;">平台</a> <a href="/ToposAI/tags/%E5%BA%94%E7%94%A8/" style="font-size: 10px;">应用</a>
-    </div>
-  </div>
-
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">归档</h3>
-    <div class="widget">
-      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/ToposAI/archives/2025/10/">十月 2025</a></li></ul>
-    </div>
-  </div>
-
-
-  
-    
-  <div class="widget-wrap">
-    <h3 class="widget-title">最新文章</h3>
-    <div class="widget">
-      <ul>
+    <!-- Collapsible content (desktop) -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
         
-          <li>
-            <a href="/ToposAI/%E4%BA%A7%E5%93%81%E4%B8%8E%E6%96%B9%E6%A1%88.html">产品与方案</a>
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/ToposAI/" target="_self">
+                <i class="iconfont icon-home-fill"></i>
+                <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/ToposAI/archives/" target="_self">
+                <i class="iconfont icon-archive-fill"></i>
+                <span>归档</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/ToposAI/categories/" target="_self">
+                <i class="iconfont icon-category-fill"></i>
+                <span>分类</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/ToposAI/tags/" target="_self">
+                <i class="iconfont icon-tags-fill"></i>
+                <span>标签</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
           </li>
         
       </ul>
     </div>
   </div>
+</nav>
 
-  
-</aside>
+<!-- Mobile grid menu overlay -->
+<div id="mobile-grid-menu" class="d-lg-none">
+  <div class="mobile-grid-menu-inner">
+    <div class="container">
+      <div class="row">
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/ToposAI/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-home-fill"></i>
+                  <span>首页</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/ToposAI/archives/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-archive-fill"></i>
+                  <span>归档</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/ToposAI/categories/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-category-fill"></i>
+                  <span>分类</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/ToposAI/tags/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-tags-fill"></i>
+                  <span>标签</span>
+                </div>
+              </a>
+            </div>
+          
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-search-btn">
+            <a href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-search"></i>
+                <span>搜索</span>
+              </div>
+            </a>
+          </div>
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-color-toggle-btn"
+               data-label-light="开灯"
+               data-label-dark="关灯">
+            <a href="javascript:;" aria-label="Color Toggle">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-dark" id="mobile-color-toggle-icon"></i>
+                <span id="mobile-color-toggle-label">关灯</span>
+              </div>
+            </a>
+          </div>
         
       </div>
-      <footer id="footer">
-  
-  <div class="outer">
-    <div id="footer-info" class="inner">
-      
-      &copy; 2025 拓扑思<br>
-      Powered by <a href="https://hexo.io/" target="_blank">Hexo</a>
     </div>
   </div>
-</footer>
+</div>
 
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('/ToposAI/img/default.png') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="An elegant Material-Design theme for Hexo"></span>
+          
+        </div>
+
+        
+      </div>
+
+      
+        <div class="scroll-down-bar">
+          <i class="iconfont icon-arrowdown"></i>
+        </div>
+      
     </div>
-    <nav id="mobile-nav">
+  </div>
+</div>
+
+
+
+</div>
+
+  </header>
+
+  <main>
+    
+      <div class="container nopadding-x-md">
+        <div id="board"
+          style="margin-top: 0">
+          
+          <div class="container">
+            <div class="row">
+              <div class="col-12 col-md-10 m-auto">
+                
+
+<h1 style="display: none">物理世界编译器</h1>
+
+  <div class="row mx-auto index-card">
+    
+    
+    <article class="col-12 col-md-12 mx-auto index-info">
+      <h2 class="index-header">
+        
+        <a href="/ToposAI/reality-engine-what-is-it.html" target="_self">
+          物理世界编译器是什么？—— 把现实世界编译成机器能用的数据
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt index-excerpt__noimg" href="/ToposAI/reality-engine-what-is-it.html" target="_self">
+        <div>
+          一句话定义：物理世界编译器（The Reality Engine），是一种把物理世界——点云、图像、激光雷达等多源传感器数据——编译成机器可读、可计算的结构化空间数据的技术体系。 如果你写过代码，这个名字的含义一个类比就能说清。而这篇文章想讲清楚的，是另一件更关键的事：为什么在「大模型什么都能生成」的今天，我们仍然需要「编译」，而不是「生成」。  一、机器要的数据，和现实给的数据，是两种东西具身智
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+          <div class="post-meta mr-3">
+            <i class="iconfont icon-date"></i>
+            <time datetime="2026-12-28 10:00" pubdate>
+              2026-12-28
+            </time>
+          </div>
+        
+        
+          <div class="post-meta mr-3 d-flex align-items-center">
+            <i class="iconfont icon-category"></i>
+            
+
+<span class="category-chains">
   
-    <a href="/ToposAI/" class="mobile-nav-link">Home</a>
   
-    <a href="/ToposAI/archives" class="mobile-nav-link">Archives</a>
+    
+      <span class="category-chain">
+        
+  <a href="/ToposAI/categories/%E5%AE%9A%E4%B9%89/" class="category-chain-item">定义</a>
   
-</nav>
+  
+
+      </span>
+    
+  
+</span>
+
+          </div>
+        
+        
+          <div class="post-meta">
+            <i class="iconfont icon-tags"></i>
+            
+              <a href="/ToposAI/tags/%E7%A9%BA%E9%97%B4%E6%99%BA%E8%83%BD/">#空间智能</a>
+            
+              <a href="/ToposAI/tags/%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E7%BC%96%E8%AF%91%E5%99%A8/">#物理世界编译器</a>
+            
+              <a href="/ToposAI/tags/%E9%AB%98%E7%B2%BE%E5%9C%B0%E5%9B%BE/">#高精地图</a>
+            
+              <a href="/ToposAI/tags/%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/">#具身智能</a>
+            
+          </div>
+        
+      </div>
+    </article>
+  </div>
+
+  <div class="row mx-auto index-card">
+    
+    
+    <article class="col-12 col-md-12 mx-auto index-info">
+      <h2 class="index-header">
+        
+        <a href="/ToposAI/%E4%BA%A7%E5%93%81%E4%B8%8E%E6%96%B9%E6%A1%88.html" target="_self">
+          产品与方案
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt index-excerpt__noimg" href="/ToposAI/%E4%BA%A7%E5%93%81%E4%B8%8E%E6%96%B9%E6%A1%88.html" target="_self">
+        <div>
+          拓扑思 (ToposAI) 是领先的空间智能解决方案提供商。我们致力于破解物理世界数字化的核心瓶颈——“数据峡谷”。 ​        通过自研的 “感知-重建-理解-赋能” 全链路技术体系，我们将混乱的原始数据（影像、点云）实时拓扑成可计算、可交互的语义化世界模型。我们的平台通过API与MCP协议，直接为AI智能体、机器人及行业应用注入空间智能，重塑智慧交通、仓储物流、智慧城市与工业制造等关
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+          <div class="post-meta mr-3">
+            <i class="iconfont icon-date"></i>
+            <time datetime="2025-10-20 23:19" pubdate>
+              2025-10-20
+            </time>
+          </div>
+        
+        
+        
+          <div class="post-meta">
+            <i class="iconfont icon-tags"></i>
+            
+              <a href="/ToposAI/tags/%E4%BA%A7%E5%93%81/">#产品</a>
+            
+              <a href="/ToposAI/tags/%E5%B9%B3%E5%8F%B0/">#平台</a>
+            
+              <a href="/ToposAI/tags/%E5%BA%94%E7%94%A8/">#应用</a>
+            
+          </div>
+        
+      </div>
+    </article>
+  </div>
+
+
+
+
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     
 
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
 
-<script src="/ToposAI/js/jquery-3.6.4.min.js"></script>
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+      <p>拓扑思（TOPOS AI）· 物理世界编译器</p>
+<p>把物理世界编译成机器可读、可计算的空间数据</p>
+
+    </div>
+  
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/ToposAI/js/events.js" ></script>
+<script  src="/ToposAI/js/plugins.js" ></script>
+
+
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
+
 
 
 
   
-<script src="/ToposAI/fancybox/jquery.fancybox.min.js"></script>
+    <script  src="/ToposAI/js/img-lazyload.js" ></script>
+  
 
 
 
 
-<script src="/ToposAI/js/script.js"></script>
+  <script  src="/ToposAI/js/local-search.js" ></script>
 
 
 
 
 
-  </div>
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/ToposAI/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
+  </noscript>
 </body>
 </html>
